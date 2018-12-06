@@ -4,7 +4,7 @@ Desenvolva uma aplicação que na implementação de sua regra de negócio utili
 
 Quanto a arquitetura da aplicação, devem ser implementados três subsistemas: um para a regra de negócio; um para implementação e acesso de tecnologias web; e, um para compartilhar informações e recursos entre os demais subsistemas.
 
-Devem ser possível que o usuário realize as operações de CRUD para as entidades `Integrante` e `Banda`. Cada usuário pode, também, manter em tempo de execução, um conjunto de playlists com suas `Bandas` favoritas. Além disso, os usuários podem receber uma `Banda` como recomendação e essa informação será compartilhada entre todos os usuários. 
+Devem ser possível que o usuário realize as operações de CRUD para as entidades `Integrante` e `Banda`. Cada usuário pode, também, manter em tempo de execução, um conjunto de playlists com suas `Bandas` favoritas. Além disso, os usuários podem receber uma `Banda` como recomendação e essa informação será compartilhada entre todos os usuários. Haverá uma página para ser recomendada uma das Bandas. 
 
 As funcionalidades precisam estar disponíveis com UI (interface para o usuário) com um template usável. 
 Algumas informações podem ser inseridas via `script sql`.
